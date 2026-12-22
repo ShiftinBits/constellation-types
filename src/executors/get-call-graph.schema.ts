@@ -42,7 +42,7 @@ import {
  *
  * The `.describe(...)` payload is intentionally programmatic-friendly so
  * tools that render schema metadata (MCP resources, doc generators) can
- * surface the deprecation note at runtime via `schema._def.description`.
+ * surface the deprecation note at runtime via `callGraphDirectionSchema.description`.
  */
 export const callGraphDirectionSchema = z
 	.preprocess(

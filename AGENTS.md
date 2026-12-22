@@ -78,7 +78,7 @@ Category barrels (`executors/index.ts`, `indexing/index.ts`) use explicit named 
 
 - **Node >=24.0.0, npm >=11.0.0** (enforced via `engine-strict` in workspace `.npmrc`)
 - **TypeScript ~5.9.3**, strict mode with `noImplicitAny` and `strictNullChecks`
-- **Zod ^3.24** is the only runtime dependency
+- **Zod ^4.6** is the only runtime dependency
 - **Husky** is configured but has no active hooks (pre-commit build hook removed)
 - All file paths in schemas use POSIX format (forward slashes)
 
